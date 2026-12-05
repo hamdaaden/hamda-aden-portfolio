@@ -1,0 +1,10 @@
+{
+  "//": "Install from the repo root: npm install. Client: cd client && npm run dev (http://localhost:5173), or npm run dev -w client. Server: cd server && npm run dev (http://localhost:5000), or npm run dev -w server. Health check: GET /api/health.",
+  "name": "hamda-aden-portfolio",
+  "private": true,
+  "version": "0.0.0",
+  "workspaces": [
+    "client",
+    "server"
+  ]
+}
